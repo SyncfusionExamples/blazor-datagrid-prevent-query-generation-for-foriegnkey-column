@@ -24,9 +24,9 @@ This sample demonstrates how to prevent query generation for a foreign-key colum
 **Visual Studio 2022**
 
 1. Clone or download the repository.
-2. Open the solution file for the `OdataV4Service` project in Visual Studio 2022.
+2. Open the solution file for the `ODataV4Service` project in Visual Studio 2022.
 3. Restore all NuGet packages.
-4. Build and run the `OdataV4Service` application.
+4. Build and run the `ODataV4Service` application.
 5. Open the solution file for the `Grid_PreventQueryGeneration` project.
 6. Restore all NuGet packages.
 7. Set `Grid_PreventQueryGeneration` as the startup project if required.
@@ -40,7 +40,7 @@ This sample demonstrates how to prevent query generation for a foreign-key colum
 3. Navigate to the OData service project directory.
 
 ```bash
-cd OdataV4Service
+cd ODataV4Service
 dotnet restore
 dotnet run
 ```
@@ -57,11 +57,10 @@ dotnet run
 
 ## Project Structure
 
-- `PreventQueryGeneration/Grid_PreventQueryGeneration/` — contains the Syncfusion Blazor DataGrid implementation that demonstrates prevention of foreign-key query generation.
-- `PreventQueryGeneration/OdataV4Service/` — contains the OData V4 service consumed by the DataGrid application.
-- `PreventQueryGeneration/Grid_PreventQueryGeneration/Pages/` — hosts the DataGrid page responsible for displaying remote data and foreign-key values.
-- `PreventQueryGeneration/Grid_PreventQueryGeneration/Data/` — contains supporting models and sample data structures used by the client application.
-- `PreventQueryGeneration/OdataV4Service/Controllers/` — exposes OData endpoints consumed by the Blazor DataGrid.
+- `Grid_PreventQueryGeneration/` — contains the Syncfusion Blazor DataGrid implementation that demonstrates prevention of foreign-key query generation.
+- `ODataV4Service/` — contains the OData V4 service consumed by the DataGrid application.
+- `Grid_PreventQueryGeneration/Components/Pages/` — hosts the DataGrid page responsible for displaying remote data and foreign-key values.
+- `ODataV4Service/Controllers/` — exposes OData endpoints consumed by the Blazor DataGrid.
 
 ## Support and Feedback
 
